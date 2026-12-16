@@ -1,0 +1,21 @@
+{
+  "name": "agent-packager",
+  "version": "0.1.0",
+  "description": "Package a coding agent with Microsoft APM and evaluate the copy using session-derived paired Pi tests.",
+  "instructions": "AGENTS.md",
+  "skills": {
+    "agent-packaging": [
+      "skills/agent-packaging/SKILL.md",
+      "skills/agent-packaging/scripts/pack.py",
+      "skills/agent-packaging/scripts/evaluate.py"
+    ]
+  },
+  "requires": [
+    "Python >=3.11",
+    "Microsoft APM 0.42.0",
+    "Pi for live evaluation"
+  ],
+  "omissions": [
+    "Examples and tests remain in the source repository. The operator supplies a reviewed plan for each agent."
+  ]
+}

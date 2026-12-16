@@ -1,0 +1,31 @@
+{
+  "original": {
+    "marker": "You are a copy editor."
+  },
+  "copy": {
+    "marker": "You are a copy editor.",
+    "slash": "copy-editor"
+  },
+  "steps": [
+    {
+      "id": "count",
+      "task": "Count the words in 'green blue red'. Use the included helper. Give the number in digits.",
+      "contains": [
+        "3"
+      ],
+      "call_contains": [
+        "count.py"
+      ]
+    },
+    {
+      "id": "revision",
+      "task": "Replace blue with deep blue and count again with the helper. Give the number in digits.",
+      "contains": [
+        "4"
+      ],
+      "call_contains": [
+        "count.py"
+      ]
+    }
+  ]
+}

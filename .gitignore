@@ -1,0 +1,12 @@
+/dist/
+__pycache__/
+*.py[cod]
+.env*
+.venv/
+*.jsonl
+*.pem
+*.key
+paired.json
+coverage.json
+*.report.json
+*.zip

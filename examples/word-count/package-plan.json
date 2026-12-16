@@ -1,0 +1,11 @@
+{
+  "name": "copy-editor",
+  "version": "0.1.0",
+  "description": "Count words in a supplied sentence using a Python helper.",
+  "instructions": "AGENTS.md",
+  "skills": {
+    "word-count": ["skills/word-count/SKILL.md", "skills/word-count/scripts/count.py"]
+  },
+  "requires": ["Python 3"],
+  "omissions": ["No external services or persistent state are required."]
+}
